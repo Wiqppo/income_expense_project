@@ -1,0 +1,13 @@
+=== PARSED TRANSACTIONS ===
+1. [EXPENSE] | Amount:    4.50 USD (    391.50 KGS) | Note: Coffee
+2. [EXPENSE] | Amount: 8500.00 KGS (  8,500.00 KGS) | Note: Rent
+3. [INCOME]  | Amount:   30.00 EUR (  2,850.00 KGS) | Note: Gift
+4. [EXPENSE] | Amount:  100.00 RUB (    110.00 KGS) | Note: Subscription
+5. [INCOME]  | Amount:  250.00 KGS (    250.00 KGS) | Note: Tips
+6. [EXPENSE] | Amount:   12.50 EUR (  1,187.50 KGS) | Note: Snacks
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:     3,100.00 KGS
+Total Outcome:   10,189.00 KGS
+Net Balance:     -7,089.00 KGS
+Skipped/Flagged Entries: 0

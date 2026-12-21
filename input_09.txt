@@ -1,0 +1,7 @@
+#TEMPLATE: [TYPE] [AMOUNT] [CURRENCY] - [NOTE]
+#TEMPLATE: [NOTE] => [AMOUNT][CURRENCY] ([TYPE])
+EXPENSE 45 USD - Dinner with team
+income 1200 EUR - Freelance project
+Gym membership => 2500сом (expense)
+Scholarship => 5000 KGS (income)
+Coffee -4.50$

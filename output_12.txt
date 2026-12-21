@@ -1,0 +1,12 @@
+=== PARSED TRANSACTIONS ===
+1. [EXPENSE] | Amount:  150.00 KGS (    150.00 KGS) | Note: Кофе с молоком
+2. [UNKNOWN] | Amount:  300.00 KGS (    300.00 KGS) | Note: Taxi [Warning: Missing type]
+3. [EXPENSE] | Amount:   20.00 EUR (  1,900.00 KGS) | Note: Books
+4. [INCOME]  | Amount:   10.00 USD (    870.00 KGS) | Note: Gift
+5. [EXPENSE] | Amount:  500.00 RUB (    550.00 KGS) | Note: Subscription
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:       870.00 KGS
+Total Outcome:    2,600.00 KGS
+Net Balance:     -1,730.00 KGS
+Skipped/Flagged Entries: 1

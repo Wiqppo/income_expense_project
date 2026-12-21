@@ -1,0 +1,12 @@
+=== PARSED TRANSACTIONS ===
+1. [UNKNOWN] | Amount:  100.00 ??? (    INVALID  ) | Note: Transfer [Warning: Missing currency & type]
+2. [EXPENSE] | Amount:     N/A USD (    INVALID  ) | Note: lunch [Warning: Missing amount]
+3. [EXPENSE] | Amount:     N/A USD (    INVALID  ) | Note: lunch [Warning: Invalid amount '12.3.4']
+4. [INCOME]  | Amount:     N/A ??? (    INVALID  ) | Note: salary [Warning: Missing amount & currency]
+5. [UNKNOWN] | Amount:     N/A ??? (    INVALID  ) | Note: Groceries [Warning: Missing amount, currency & type]
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:         0.00 KGS
+Total Outcome:        0.00 KGS
+Net Balance:         +0.00 KGS
+Skipped/Flagged Entries: 5
