@@ -1,0 +1,5 @@
+Salary 45000 KGS
+Bonus 150 USD
+Received 2000 сом from Aibek
+Refund 25 EUR from shop
+Cashback 300 KGS
