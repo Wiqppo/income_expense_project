@@ -5,7 +5,7 @@ A Java program that reads messy money messages (bank SMS, receipts, notes) from 
 **Author:** Erjan Aralbaev, group SCA-25 A, IT & Business College Ala-Too
 
 - **Presentation:** [link to slides](https://docs.google.com/presentation/d/1QdAGfggk7yvcEHyEHgutvy-QDKnf1PNGYadq-iEzIuY/edit?usp=sharing)
-- **Video:** [link to video](PASTE_VIDEO_LINK_HERE)
+- **Video:** [link to video](https://drive.google.com/file/d/1uQ4kKlCkR5JgPxhybXyjEhLMBgJ7v15q/view?usp=drivesdk)
 
 ---
 
